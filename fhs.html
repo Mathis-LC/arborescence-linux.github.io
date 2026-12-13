@@ -1,0 +1,127 @@
+<!DOCTYPE HTML> 
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Site arborescence système de fichiers Linux</title>
+		
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
+
+        <script src="./static/scripts/navbar.js" defer></script>
+        <script src="./static/scripts/navbar-indicator.js" defer></script>       
+	</head>
+    <body>
+        <header>
+            <nav class="navbar is-fixed-top is-dark" aria-label="main navigation">
+
+                <div class="navbar-brand">
+                    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                    </a>
+                </div>
+
+                <div class="navbar-menu">
+                    <div class="navbar-start">
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./index.html">Accueil</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./fhs.html">Arborescence Linux</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./usr-merge.html">/usr Merge</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./lib.html">Répertoires /lib</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./ext.html">Spécificités EXT</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="section site-content mt-6">
+            <div class="table-container">           
+                <table>
+                    <caption class="mb-3">Norme de hiérarchie du système de fichiers sous Linux (<abbr title="Filesystem Hierarchy Standard">FHS</abbr>)</caption>
+                    <thead>
+                        <tr>
+                            <th class="has-text-centered">Répertoire</th>
+                            <th class="has-text-centered">Rôle</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>/bin</td>
+                            <td>Commandes et programmes utilisateur</td>
+                        </tr>
+                        <tr>
+                            <td>/boot</td>
+                            <td>Fichiers de démarrage</td>
+                        </tr>
+                        <tr>
+                            <td>/dev</td>
+                            <td>Fichiers de périphériques</td>
+                        </tr>                    
+                        <tr>
+                            <td>/etc</td>
+                            <td>Fichiers de configuration du système (etc = Editing Text Config)</td>
+                        </tr>
+                        <tr>
+                            <td>/home</td>
+                            <td>Répertoires personnels des utilisateurs</td>
+                        </tr>
+                        <tr>
+                            <td>/lib</td>
+                            <td>Bibliothèques système</td>
+                        </tr>
+                        <tr>
+                            <td>/media</td>
+                            <td>Supports amovibles</td>
+                        </tr>                                        
+                        <tr>
+                            <td>/mnt</td>
+                            <td>Répertoire de montage</td>
+                        </tr>
+                        <tr>
+                            <td>/opt</td>
+                            <td>Applications facultatives</td>
+                        </tr>
+                        <tr>
+                            <td>/proc</td>
+                            <td>Informations sur les processus et le noyau (système de fichiers virtuel)</td>
+                        </tr>                
+                        <tr>
+                            <td>/root</td>
+                            <td>Répertoire personnel de l'utilisateur root</td>
+                        </tr>
+                        <tr>
+                            <td>/run</td>
+                            <td>Données d'exécution</td>
+                        </tr>                    
+                        <tr>
+                            <td>/sbin</td>
+                            <td>Commandes et outils d'administration système</td>
+                        </tr>                     
+                        <tr>
+                            <td>/srv</td>
+                            <td>Données des services</td>
+                        </tr>
+                        <tr>
+                            <td>/sys</td>
+                            <td>Informations sur les périphériques et le noyau (système de fichiers virtuel)</td>
+                        </tr>                                    
+                        <tr>
+                            <td>/tmp</td>
+                            <td>Fichiers temporaires</td>
+                        </tr>
+                        <tr>
+                            <td>/usr</td>
+                            <td>Programmes et ressources utilisateur (usr = Universal system resources)</td>
+                        </tr>                                        
+                        <tr>
+                            <td>/var</td>
+                            <td>Fichiers de données variables</td>
+                        </tr>                    
+                    </tbody>
+                </table>   
+            </div>                           
+        </main>
+    </body>
+</html>
